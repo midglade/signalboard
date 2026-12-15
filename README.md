@@ -40,7 +40,7 @@ It is free to use and self-host, with unlimited voters and commenters. Every fea
 Requires Node.js 22.5 or newer.
 
 ```bash
-git clone https://github.com/dgh1999/signalboard.git
+git clone https://github.com/midglade/signalboard.git
 cd signalboard
 npm test          # 36 tests
 npm run seed      # optional: demo workspace, login demo@signalboard.local / demo-password
